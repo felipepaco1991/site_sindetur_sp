@@ -17,6 +17,16 @@ export const circulares = [
         titulo: "Contribuição Associativa 2026",
         url: "/materiais/circulares/2026/0032026-contribuicao-associativa-2026.pdf",
       },
+      {
+        numero: "Circular 04/2026",
+        titulo: "Convenção Coletiva de Trabalho 2026-2028 - Setetur",
+        url: "/materiais/circulares/2026/0042026-cct-2026-2028-sindetur-sp-setetur.pdf",
+      },
+      {
+        numero: "Circular 05/2026",
+        titulo: "Recesso Final de Ano 2026",
+        url: "/materiais/circulares/2026/0052026-recesso-final-de-ano-2026.pdf",
+      },
     ],
   },
   {
