@@ -12,6 +12,7 @@ import BeneficiosConvenios from './pages/BeneficiosConvenios';
 import CCT from './pages/CCT';
 import Circulares from './pages/Circulares';
 import Comunicados from './pages/Comunicados';
+import Escala5x2 from './pages/Escala5x2';
 import GuiaNR01 from './pages/GuiaNR01';
 import ReformaTributaria from './pages/ReformaTributaria';
 import TurismoEmNumeros from './pages/TurismoEmNumeros';
@@ -57,6 +58,7 @@ const AuthenticatedApp = () => {
         <Route path="/cct" element={<CCT />} />
         <Route path="/circulares" element={<Circulares />} />
         <Route path="/comunicados" element={<Comunicados />} />
+        <Route path="/escala-5x2" element={<Escala5x2 />} />
         <Route path="/guia-nr01" element={<GuiaNR01 />} />
         <Route path="/reforma-tributaria" element={<ReformaTributaria />} />
         <Route path="/turismo-em-numeros" element={<TurismoEmNumeros />} />

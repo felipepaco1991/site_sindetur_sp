@@ -23,6 +23,7 @@ export default function SiteLayout() {
     const titles = {
       "/associe-se": "Associe-se ao Sindetur-SP",
       "/contribuicao": "Contribuição | Sindetur-SP",
+      "/escala-5x2": "Sobre a escala 5x2 | Sindetur-SP",
     };
     if (!titles[pathname]) return;
     const previousTitle = document.title;

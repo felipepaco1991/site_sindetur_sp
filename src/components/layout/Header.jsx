@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Instagram, Linkedin, FileSearch, ChevronDown, FileText, BookOpen, Handshake, GraduationCap, Landmark, CalendarDays, Megaphone } from "lucide-react";
+import { Menu, X, Instagram, Linkedin, FileSearch, ChevronDown, FileText, BookOpen, Handshake, GraduationCap, Landmark, CalendarDays, Megaphone, Clock } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   DropdownMenu,
@@ -27,6 +27,7 @@ const navLinks = [
     children: [
       { label: "Circulares", path: "/circulares", icon: FileText },
       { label: "Comunicados", path: "/comunicados", icon: Megaphone },
+      { label: "Sobre a escala 5x2", path: "/escala-5x2", icon: Clock },
       { label: "Guia NR-01", path: "/guia-nr01", icon: BookOpen },
       { label: "Reforma Tributária", path: "/reforma-tributaria", icon: Landmark },
     ],

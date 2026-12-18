@@ -27,6 +27,11 @@ export const circulares = [
         titulo: "Recesso Final de Ano 2026",
         url: "/materiais/circulares/2026/0052026-recesso-final-de-ano-2026.pdf",
       },
+      {
+        numero: "Circular 06/2026",
+        titulo: "Conclusão das Negociações Coletivas de Trabalho 2026-2028",
+        url: "/materiais/circulares/2026/0062026-conclusao-negociacoes-ccts-2026-2028.pdf",
+      },
     ],
   },
   {
